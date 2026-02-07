@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #000;
+    overflow-x: hidden;
+    position: relative;
+    transition: 0.3s;
+    height: 100vh;
+    max-width: 1200px;
+    margin: auto;
+    width: 100vw;
+}
+.dark{
+  background: #111;
+  color: #fff;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+    background: #efe8e8;
+    height: 10vh;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    z-index: 1000;
+    margin: auto;
+    max-width: 1200px;
+    
+}
+.navbar .logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navbar .logo img{
+  width: 70px;
+  height: 70px;
+  margin-left: 20px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: blue;
+  font-weight: 600;
+}
+.nav-links a:hover{
+ color: black; 
+}
+
+.toggle-theme{
+ cursor: pointer;
+}
+
+.hero {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  position: relative;
+  min-height: 90vh;
+}
+
+.intro h1{
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.highlight{
+    color: red;
+}
+
+.contact-btn{
+  margin-top: 50px;
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+
+}
+
+.hero-img img{
+  width: 300px;
+  border-radius: 156% 85% 98% 99%;
+  border: 2px solid white;
+}
+
+
+.socials{
+    margin-top: 50px;
+}
+
+
+.socials img {
+  height: 24px;
+  width: 24px;
+  margin-right: 10px;
+}
+
+.about {
+  padding: 0px 5%;
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: red;
+}
+
+.about p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.skills {
+  padding: 80px 10%;
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: red;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  padding: 15px 25px;
+  border: 2px solid red;
+  border-radius: 10px;
+  font-weight: bold;
+  background: #fff;
+  color: #000;
+}
+
+
+/* Hamburger */
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  
+  .menu-btn {
+    display: block;
+    color: blue;
+  }
+
+  .nav-links{
+    position: absolute;
+    top: 70px;
+    width: 100vw;
+    left: 0;
+    align-items: center;
+    padding: 20px 0;
+    display: none;
+    /* flex-direction: column; */
+    margin-top: 20px;
+    background-color: #fff;
+    max-width: 500px;
+  }
+  .nav-links:hover{
+    color: rgb(26, 6, 6);
+  }
+
+  .nav-links.show{
+    display: flex;
+  }
+
+  .hero .hero-img img{
+  width: 150px;
+  border-radius: 156% 85% 98% 99%;
+  border: 2px solid white;
+  margin-bottom: 25vh;
+  }
+
+  .intro h1{
+    font-size: 2rem;
+    line-height: 1.4;
+}
+  .contact-btn{
+  padding: 5px 10px;
+  background: red;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 10px;
+  }
+}
